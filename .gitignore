@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files (only checked-in examples are allowed)
+.env
+.env.*
+!.env.example
+
+# Build output and coverage
+dist/
+**/dist/
+build/
+coverage/
+.nyc_output/
+
+# Runtime uploads and local data
+server/uploads/
+uploads/
+*.sqlite
+*.db
+
+# Logs and caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.cache/
+.vite/
+.eslintcache
+.npm/
+*.tsbuildinfo
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
